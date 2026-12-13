@@ -1,0 +1,22 @@
+=== RACUN ===
+Relacija: G_0_4 -> G_9_9
+Datum kupovine: 23.09.2025 11:11:52
+Ukupno: trajanje 10185 min, cijena 8830, presjedanja 13
+
+Segmenti:
+1. A_0_4 -> Z_0_5 (03:15-04:55), Cijena: 680 (cekanje: 0 min)
+2. Z_0_5 -> A_1_5 (01:55-03:45), Cijena: 710 (cekanje: 1260 min)
+3. A_1_5 -> A_2_5 (01:50-03:15), Cijena: 350 (cekanje: 1325 min)
+4. A_2_5 -> A_3_5 (06:45-09:00), Cijena: 630 (cekanje: 210 min)
+5. A_3_5 -> A_4_5 (06:05-08:45), Cijena: 920 (cekanje: 1265 min)
+6. A_4_5 -> A_5_5 (15:20-18:05), Cijena: 810 (cekanje: 395 min)
+7. A_5_5 -> A_5_6 (21:10-21:50), Cijena: 680 (cekanje: 185 min)
+8. A_5_6 -> Z_6_6 (00:15-02:35), Cijena: 320 (cekanje: 145 min)
+9. Z_6_6 -> Z_6_7 (04:10-05:40), Cijena: 710 (cekanje: 95 min)
+10. Z_6_7 -> Z_6_8 (00:45-03:10), Cijena: 320 (cekanje: 1145 min)
+11. Z_6_8 -> A_6_9 (19:25-20:45), Cijena: 350 (cekanje: 975 min)
+12. A_6_9 -> A_7_9 (14:00-16:10), Cijena: 470 (cekanje: 1035 min)
+13. A_7_9 -> A_8_9 (18:00-20:10), Cijena: 910 (cekanje: 110 min)
+14. A_8_9 -> A_9_9 (03:55-05:00), Cijena: 970 (cekanje: 465 min)
+
+=== KRAJ RACUNA ===
